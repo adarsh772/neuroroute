@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#0b1020"/>
+  <rect x="48" y="48" width="1104" height="534" rx="18" fill="#0f172a" stroke="#26324d"/>
+  <text x="88" y="116" fill="#8fa3c8" font-family="Inter, system-ui, sans-serif" font-size="20">NEUROROUTE PLAYGROUND</text>
+  <text x="88" y="176" fill="#e6edf9" font-family="Inter, system-ui, sans-serif" font-size="38" font-weight="700">Add a pathway screenshot here</text>
+  <text x="88" y="220" fill="#8fa3c8" font-family="Inter, system-ui, sans-serif" font-size="20">Replace docs/assets/playground-placeholder.svg after deployment.</text>
+  <rect x="88" y="280" width="520" height="250" rx="14" fill="#14203a" stroke="#2f4266"/>
+  <rect x="632" y="280" width="480" height="250" rx="14" fill="#14203a" stroke="#2f4266"/>
+  <circle cx="140" cy="340" r="10" fill="#5eead4"/>
+  <circle cx="300" cy="340" r="10" fill="#93c5fd"/>
+  <circle cx="460" cy="340" r="10" fill="#fbbf24"/>
+  <line x1="150" y1="340" x2="290" y2="340" stroke="#3b4b6b" stroke-width="3"/>
+  <line x1="310" y1="340" x2="450" y2="340" stroke="#3b4b6b" stroke-width="3"/>
+  <text x="112" y="400" fill="#8fa3c8" font-family="Inter, system-ui, sans-serif" font-size="18">Estimator → Retriever/Tool → LLM → Verifier → Gate</text>
+  <text x="112" y="440" fill="#8fa3c8" font-family="Inter, system-ui, sans-serif" font-size="18">Each card shows pathway, stop_reason, latency target, cost, and model.</text>
+  <text x="656" y="330" fill="#5eead4" font-family="JetBrains Mono, monospace" font-size="16">RUN DEMO</text>
+  <text x="656" y="370" fill="#e6edf9" font-family="Inter, system-ui, sans-serif" font-size="18">5 canned prompts: easy, RAG, calculator,</text>
+  <text x="656" y="398" fill="#e6edf9" font-family="Inter, system-ui, sans-serif" font-size="18">high-risk + verifier, and image.</text>
+</svg>

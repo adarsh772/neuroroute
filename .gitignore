@@ -1,0 +1,37 @@
+# Secrets and local configuration
+backend/.env
+backend/.env.*
+!backend/.env.example
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+
+# Local databases and generated indexes
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+backend/data/
+data/
+backend/eval_results/*.tmp
+backend/eval_results/*partial.json
+
+# Build output and caches
+frontend/dist/
+frontend/coverage/
+node_modules/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+*.egg-info/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
