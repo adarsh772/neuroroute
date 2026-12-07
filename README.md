@@ -2,7 +2,7 @@
 
 **A multi-tier AI inference gateway and observability dashboard that builds the cheapest sufficient execution pathway for every request — then learns from measured outcomes.**
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-add%20Vercel%20URL-5eead4?style=for-the-badge)](https://github.com/)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-neuroroute--rose.vercel.app-5eead4?style=for-the-badge)](https://neuroroute-rose.vercel.app)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
 [![React](https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=0b1020)](https://react.dev/)
@@ -11,8 +11,9 @@
 [![LangGraph](https://img.shields.io/badge/LangGraph-routing-1C3C3C)](https://langchain-ai.github.io/langgraph/)
 [![LiteLLM](https://img.shields.io/badge/LiteLLM-multi--provider-111827)](https://docs.litellm.ai/)
 
-> **Live demo:** _add the Vercel URL after deployment_  
-> **Backend health:** _add the Railway `/health` URL after deployment_
+> **Live demo:** https://neuroroute-rose.vercel.app  
+> **Backend health:** https://api-production-109cffc5.up.railway.app/health  
+> **Source:** https://github.com/adarsh772/neuroroute
 
 ![Dashboard preview](docs/assets/dashboard-placeholder.svg)
 ![Playground preview](docs/assets/playground-placeholder.svg)

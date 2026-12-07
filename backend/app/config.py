@@ -348,7 +348,7 @@ class RoutingConfig(BaseModel):
     knn_enabled: bool = True
     knn_k: int = Field(default=5, ge=1, le=25)
     knn_weight: float = Field(default=0.55, ge=0.0, le=1.0)
-    knn_seed_path: str = Field(default="app/data/router_seed.jsonl")
+    knn_seed_path: str = Field(default="app/seeds/router_seed.jsonl")
     risk_context_cue_required: bool = True
 
     # LLM call defaults
@@ -402,7 +402,7 @@ class RetrievalConfig(BaseModel):
     semantic_cache_enabled: bool = True
     semantic_cache_threshold: float = Field(default=0.95, ge=0.0, le=1.0)
     semantic_cache_max_entries: int = Field(default=256, ge=1)
-    seed_path: str = Field(default="app/data/kb_seed.jsonl")
+    seed_path: str = Field(default="app/seeds/kb_seed.jsonl")
 
 
 class AttachmentConfig(BaseModel):
@@ -575,7 +575,7 @@ routing = RoutingConfig(
     knn_enabled=_env_bool("KNN_ROUTER_ENABLED", True),
     knn_k=_env_int("KNN_K", 5),
     knn_weight=_env_float("KNN_WEIGHT", 0.55),
-    knn_seed_path=_env_str("KNN_SEED_PATH", "app/data/router_seed.jsonl"),
+    knn_seed_path=_env_str("KNN_SEED_PATH", "app/seeds/router_seed.jsonl"),
     risk_context_cue_required=_env_bool("RISK_CONTEXT_CUE_REQUIRED", True),
     llm_timeout_s=_env_float("LLM_TIMEOUT_S", 30.0),
     llm_temperature=_env_float("LLM_TEMPERATURE", 0.2),
@@ -624,7 +624,7 @@ retrieval = RetrievalConfig(
     semantic_cache_enabled=_env_bool("SEMANTIC_CACHE_ENABLED", True),
     semantic_cache_threshold=_env_float("SEMANTIC_CACHE_THRESHOLD", 0.95),
     semantic_cache_max_entries=_env_int("SEMANTIC_CACHE_MAX_ENTRIES", 256),
-    seed_path=_env_str("KB_SEED_PATH", "app/data/kb_seed.jsonl"),
+    seed_path=_env_str("KB_SEED_PATH", "app/seeds/kb_seed.jsonl"),
 )
 
 attachments = AttachmentConfig(

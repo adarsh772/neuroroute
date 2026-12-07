@@ -15,6 +15,18 @@ The backend is deployed as a Docker service from `backend/Dockerfile`. Railway
 builds the image from the repository directory, injects `PORT`, and routes the
 public domain to that port. `GET /health` is the health check.
 
+## Current public deployment
+
+| Surface | URL |
+| --- | --- |
+| Dashboard | https://neuroroute-rose.vercel.app |
+| API | https://api-production-109cffc5.up.railway.app |
+| Health | https://api-production-109cffc5.up.railway.app/health |
+| Source | https://github.com/adarsh772/neuroroute |
+
+Railway project `neuroroute`, service `api`; Neon project `neuroroute`
+(`aws-us-east-2`); Vercel project `neuroroute`.
+
 ## 1. Prerequisites
 
 ```powershell

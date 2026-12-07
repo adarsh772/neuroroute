@@ -3,7 +3,7 @@
 
 The retriever prefers Qdrant and falls back to a deterministic in-memory numpy
 index when qdrant-client is not installed.  Re-run this after editing
-``backend/app/data/kb_seed.jsonl`` so the persistent index picks up changes.
+``backend/app/seeds/kb_seed.jsonl`` so the persistent index picks up changes.
 """
 
 from __future__ import annotations
@@ -72,7 +72,7 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument(
         "--seed-path",
         default=None,
-        help="JSONL seed file (default: backend/app/data/kb_seed.jsonl)",
+        help="JSONL seed file (default: backend/app/seeds/kb_seed.jsonl)",
     )
     parser.add_argument("--qdrant-path", default=None)
     parser.add_argument("--collection", default=None)
