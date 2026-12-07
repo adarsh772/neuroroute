@@ -75,4 +75,4 @@
 - [x] Read CORS origins from `FRONTEND_URL` (comma-separated) with local fallback.
 - [x] Add production Dockerfile, slim requirements, Vercel SPA config, deployment guide, and safe `.env.example`.
 - [x] Rewrite README for public/recruiter use with badges, architecture, setup, env table, curl examples, and screenshot placeholders.
-- [ ] Create the public GitHub repository, push `main`, deploy Neon + Koyeb + Vercel, and replace the live-demo placeholders.
+- [ ] Create the public GitHub repository, push `main`, deploy Neon + Railway + Vercel, and replace the live-demo placeholders.

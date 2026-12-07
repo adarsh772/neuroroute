@@ -12,7 +12,7 @@
 [![LiteLLM](https://img.shields.io/badge/LiteLLM-multi--provider-111827)](https://docs.litellm.ai/)
 
 > **Live demo:** _add the Vercel URL after deployment_  
-> **Backend health:** _add the Koyeb `/health` URL after deployment_
+> **Backend health:** _add the Railway `/health` URL after deployment_
 
 ![Dashboard preview](docs/assets/dashboard-placeholder.svg)
 ![Playground preview](docs/assets/playground-placeholder.svg)
@@ -73,7 +73,7 @@ flowchart LR
 | Intelligence | **kNN + heuristics + contextual bandit** | Complexity/modality estimate, Thompson-sampled tier arm, policy versioning + rollback |
 | Telemetry | **PostgreSQL (Neon) + SQLAlchemy async** | Per-request traces, node timings, costs, latency, confidence, benchmark runs, policy state |
 | Dashboard | **React + TypeScript + Tailwind + Recharts** | Playground, compare, metrics/Pareto, traces, benchmark, optimizer curve |
-| Deploy | **Koyeb + Vercel** | Dockerized API on Koyeb, static Vite dashboard on Vercel |
+| Deploy | **Railway + Vercel** | Dockerized API on Railway, static Vite dashboard on Vercel |
 
 ### Request lifecycle
 
@@ -242,10 +242,10 @@ The free-tier path is documented end-to-end in
 [`docs/DEPLOYMENT.md`](docs/DEPLOYMENT.md):
 
 1. **Neon** — create Postgres and copy the `sslmode=require` URL.
-2. **Koyeb** — deploy `backend/Dockerfile`, set `DATABASE_URL`, provider keys,
+2. **Railway** — deploy `backend/Dockerfile`, set `DATABASE_URL`, provider keys,
    and `FRONTEND_URL`; health check `/health`.
-3. **Vercel** — deploy `frontend/`, set `VITE_API_URL` to the Koyeb URL, then
-   update `FRONTEND_URL` on Koyeb to the final Vercel URL.
+3. **Vercel** — deploy `frontend/`, set `VITE_API_URL` to the Railway URL, then
+   update `FRONTEND_URL` on Railway to the final Vercel URL.
 
 ```powershell
 # Backend image can be built locally too

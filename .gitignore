@@ -6,6 +6,12 @@ frontend/.env
 frontend/.env.*
 !frontend/.env.example
 
+# CLI-local project links (never commit)
+.neon
+.neon/
+.vercel/
+.railway/
+
 # Local databases and generated indexes
 *.db
 *.db-journal

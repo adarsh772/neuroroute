@@ -1,4 +1,4 @@
-# Slim production image for Koyeb/Render/Fly.
+# Slim production image for Railway/Render/Fly.
 # qdrant-client and sentence-transformers are optional; the app falls back to
 # the numpy retriever and the deterministic hashing embedder when absent.
 fastapi
