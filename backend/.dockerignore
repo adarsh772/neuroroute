@@ -11,7 +11,7 @@ venv/
 *.db
 *.sqlite
 *.sqlite3
-data/
+/data/
 eval_results/
 tests/
 last.txt

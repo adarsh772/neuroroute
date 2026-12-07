@@ -42,6 +42,9 @@
 - **Symptom:** The benchmark sidebar and page disagree (`45-prompt` vs `15-prompt`) or omit adversarial prompts.
   - **Root Cause:** The frontend catalog drifted from `backend/app/benchmark/dataset.py`.
   - **Solution:** Both surfaces read `BENCHMARK_SUITE_SIZE` from `frontend/src/lib/benchmarkPrompts.ts`, which mirrors the true 53-prompt backend suite (15/15/15/8).
+- **Symptom:** Railway logs say `Router seed file not found: /app/app/data/router_seed.jsonl` and RAG/KNN falls back to defaults.
+  - **Root Cause:** A broad `.gitignore`/`.dockerignore` `data/` rule also matched the source seed directory `backend/app/data/`, so `kb_seed.jsonl` and `router_seed.jsonl` never reached Git or the image.
+  - **Solution:** Ignore only the root runtime directory (`/data/`) plus `backend/data/`, and keep `backend/app/data/*.jsonl` tracked. Verify with `git check-ignore -v backend/app/data/router_seed.jsonl` (should print nothing).
 - **Symptom:** Railway/container startup fails with `ImportError: The SQLAlchemy asyncio module requires that the Python 'greenlet' library is installed`.
   - **Root Cause:** The slim production image installed `sqlalchemy` without the asyncio extra; local environments often have `greenlet` transitively, so the failure only appears in production.
   - **Solution:** Depend on `sqlalchemy[asyncio]>=2.0` and `greenlet>=3.0` in both `backend/requirements.txt` and `backend/requirements-prod.txt`, then rebuild the image.

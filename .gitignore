@@ -18,7 +18,7 @@ frontend/.env.*
 *.sqlite
 *.sqlite3
 backend/data/
-data/
+/data/
 backend/eval_results/*.tmp
 backend/eval_results/*partial.json
 
