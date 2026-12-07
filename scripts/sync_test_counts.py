@@ -6,7 +6,7 @@ Usage:
 
 The script never guesses a count. It runs ``pytest -q`` in ``backend/`` and
 ``npm.cmd run test:run`` in ``frontend/`` and copies the parsed totals into the
-marked blocks in README.md, docs/SETUP.md, docs/TESTING.md, and docs/RESULTS.md.
+marked block in README.md.
 """
 
 from __future__ import annotations
@@ -22,9 +22,6 @@ START = "<!-- TESTS:START -->"
 END = "<!-- TESTS:END -->"
 FILES = [
     REPO_ROOT / "README.md",
-    REPO_ROOT / "docs" / "SETUP.md",
-    REPO_ROOT / "docs" / "TESTING.md",
-    REPO_ROOT / "docs" / "RESULTS.md",
 ]
 
 
@@ -90,12 +87,6 @@ def main() -> int:
     )
     for path in FILES:
         _replace_block(path, block)
-    changelog = REPO_ROOT / "CHANGELOG.md"
-    with changelog.open("a", encoding="utf-8") as handle:
-        handle.write(
-            f"\n- Verification ({stamp}): backend {backend_passed} passed "
-            f"({backend_skipped} skipped), frontend {frontend_passed} passed.\n"
-        )
     print(
         f"Synced backend={backend_passed} passed/{backend_skipped} skipped, "
         f"frontend={frontend_passed} passed."

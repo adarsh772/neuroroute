@@ -74,7 +74,7 @@ class EscalationRecord(BaseModel):
 class InferenceTraceRecord(BaseModel):
     """Serializable form of one inference trace.
 
-    Mirrors the ``inference_traces`` table in ``docs/DATABASE.md``.  Phase 4
+    Mirrors the ``inference_traces`` table schema.  Phase 4
     will persist this model; Phase 2 only needs the schema available.
     """
 

@@ -1,10 +1,10 @@
 #!/usr/bin/env python
 """Run the NeuroRoute benchmark and write honest, reproducible results.
 
-Writes ``docs/RESULTS.md`` plus a timestamped JSON payload.  Every number in
-the markdown comes from the run itself; when the measured arms could not reach
-a provider the report is labelled as projected instead of pretending the
-savings are measured.
+Writes a timestamped JSON payload plus an optional Markdown report.  Every
+number in the report comes from the run itself; when the measured arms could
+not reach a provider the report is labelled as projected instead of pretending
+the savings are measured.
 
 Examples
 --------

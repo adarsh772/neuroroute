@@ -105,8 +105,8 @@ flowchart LR
 - Source: `backend\eval_results\results-20261207T071626Z.json`
 <!-- RESULTS:END -->
 
-Full methodology, per-category tables, ablations, and limitations live in
-[`docs/RESULTS.md`](docs/RESULTS.md). The Optimizer page reads
+Full methodology, per-category tables, ablations, and limitations live in the
+generated JSON under `backend/eval_results/`. The Optimizer page reads
 `GET /api/v1/optimizer/curve`; the Metrics page reads the latest measured JSON
 for the Pareto scatter.
 
@@ -229,18 +229,17 @@ python scripts/run_full_eval.py --quick --mode measured
 # Full 53-prompt suite, resumable and globally paced
 python scripts/run_full_eval.py --full --mode measured --resume --min-interval 1.0
 
-# Refresh README/docs from the newest non-partial JSON
+# Refresh README from the newest non-partial JSON
 python scripts/sync_readme_results.py
 ```
 
 A quota-blocked full run leaves a labelled partial JSON; it never fabricates the
-remaining prompts. See [`docs/RESULTS.md`](docs/RESULTS.md) for the schema,
-ablations, calibration, and limitations.
+remaining prompts. The generated JSON retains the schema, ablations, calibration,
+and limitations.
 
 ## Production deployment
 
-The free-tier path is documented end-to-end in
-[`docs/DEPLOYMENT.md`](docs/DEPLOYMENT.md):
+The free-tier deployment path:
 
 1. **Neon** — create Postgres and copy the `sslmode=require` URL.
 2. **Railway** — deploy `backend/Dockerfile`, set `DATABASE_URL`, provider keys,
@@ -303,7 +302,7 @@ frontend/
   src/            React dashboard (Playground, Compare, Metrics, Traces, Optimizer)
   public/demo/    sample image for the demo runner
 scripts/          model check, KB seed, full eval, optimizer curve, sync, packager
-docs/             PRD, architecture, API, database, design, results, security, demo, deployment
+docs/assets/      screenshot placeholders
 ```
 
 ## Notes and limitations
@@ -314,6 +313,6 @@ docs/             PRD, architecture, API, database, design, results, security, d
   tiers is $0.
 - The full 53-prompt measured run can be blocked by provider free-tier quotas.
   In that case the quick measured run is the source of the headline numbers and
-  the limitation is stated in `docs/RESULTS.md`.
+  the limitation is recorded in the generated results JSON.
 - Local Ollama is an optional fallback only. Hosted providers are the default
   and are what the measured results use.

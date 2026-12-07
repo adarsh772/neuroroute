@@ -1,4 +1,4 @@
-"""SQLAlchemy models matching ``docs/DATABASE.md``."""
+"""SQLAlchemy models for the NeuroRoute database schema."""
 
 from __future__ import annotations
 
