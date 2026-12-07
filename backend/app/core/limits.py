@@ -16,7 +16,7 @@ from app.config import api as api_config
 
 
 def client_ip(request: Request) -> str:
-    """Resolve the caller IP, honouring the proxy header set by Koyeb/Vercel."""
+    """Resolve the caller IP, honouring the proxy header set by Railway/Vercel."""
 
     forwarded = (request.headers.get("x-forwarded-for") or "").strip()
     if forwarded:
